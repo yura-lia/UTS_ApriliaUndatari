@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile Submitted</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/bootstrap-grid.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav>
+    <ul>
+        <li><a href="index.html">HOME</a></li>
+    </ul>
+</nav>
+
+<section class="profil-section">
+
+    <div class="profil-container hasil-container">
+
+        <h1>Profil Tersimpan</h1>
+
+        <p>
+            Berikut hasil input data yang baru saja Anda simpan.
+        </p>
+
+        <div class="hasil-profil">
+            <p><b>NIM:</b> <span id="hasilNim"></span></p>
+            <p><b>Nama:</b> <span id="hasilNama"></span></p>
+            <p><b>Alamat:</b> <span id="hasilAlamat"></span></p>
+            <p><b>Hobi:</b> <span id="hasilHobi"></span></p>
+            <p><b>Instagram:</b> <span id="hasilInstagram"></span></p>
+        </div>
+
+        <a href="profil.html" class="button">
+            Kembali ke Form
+        </a>
+
+    </div>
+
+</section>
+
+<section class="footer-contact">
+    <h1>
+        any questions?<br>
+        find me here<br>
+        email@zikra.id
+    </h1>
+
+    <p>
+        designed & developed by Andi Zikra 2024
+    </p>
+</section>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+
+document.getElementById("hasilNim").innerText = params.get("nim");
+document.getElementById("hasilNama").innerText = params.get("nama");
+document.getElementById("hasilAlamat").innerText = params.get("alamat");
+document.getElementById("hasilHobi").innerText = params.get("hobi");
+document.getElementById("hasilInstagram").innerText = params.get("instagram");
+
+</script>
+
+</body>

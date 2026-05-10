@@ -1,0 +1,27 @@
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+}
+
+.col-sm{
+    flex: 1;
+    min-width: 300px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+    .row{
+        flex-direction: column;
+    }
+
+}

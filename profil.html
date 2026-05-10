@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Form Profil</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/bootstrap-grid.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+    <ul>
+        <li><a href="#contact">CONTACT</a></li>
+        <li><a href="#works">WORKS</a></li>
+        <li><a href="#experience">EXPERIENCE</a></li>
+        <li><a href="index.html">_</a></li>
+        <li><a href="profil.html">PROFIL</a></li>
+        <li><a href="#">TWITTER</a></li>
+        <li><a href="#">LINKEDIN</a></li>
+    </ul>
+</nav>
+
+<!-- FORM SECTION -->
+
+<section class="profil-section">
+
+    <div class="profil-container">
+
+        <h1>Form Profil</h1>
+
+        <p>
+            Isi data diri singkat di bawah ini,lalu tekan tombol simpan untuk melihat hasilnya.
+        </p>
+
+        <form action="profil-tampil.html">
+
+            <label>NIM</label>
+            <input 
+            type="text" 
+            name="nim" 
+            required
+            oninvalid="this.setCustomValidity('NIM nya di isi yah manizzz!')"
+            oninput="this.setCustomValidity('')"
+            >
+
+            <label>Nama</label>
+            <input 
+            type="text" 
+            name="nama" 
+            required
+            oninvalid="this.setCustomValidity('Nama nya di isi yah manizzz!')"
+            oninput="this.setCustomValidity('')"
+            >
+
+            <label>Alamat</label>
+            <textarea 
+            name="alamat" 
+            required
+            oninvalid="this.setCustomValidity('Alamat nya di isi yah manizzz!')"
+            oninput="this.setCustomValidity('')"
+            ></textarea>
+
+            <label>Hobi</label>
+            <input 
+            type="text" 
+            name="hobi" 
+            required
+            oninvalid="this.setCustomValidity('Hobi nya di isi yah manizzz!')"
+            oninput="this.setCustomValidity('')"
+            >
+
+            <label>Instagram</label>
+            <input 
+            type="text" 
+            name="instagram" 
+            placeholder="@username"
+            required
+            oninvalid="this.setCustomValidity('Instagram nya di isi yah manizzz!')"
+            oninput="this.setCustomValidity('')"
+            >
+
+            <button type="submit">
+                Simpan
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+</section>
+
+<section class="footer-contact">
+    <h1>
+        Do you have any questions?<br>
+        Visit me at<br>
+        liaaly10@gmail.com
+    </h1>
+
+    <p>
+        created by the cute Aprilia Undatari 2026
+    </p>
+</section>
+
+</body>
+</html>
+
+</body>
+</html>
